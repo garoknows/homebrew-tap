@@ -1,6 +1,6 @@
 cask "tracker-for-github" do
-  version "1.2.0"
-  sha256 "fe314bfaaf7b0818b33826e79ce7f239234e0b9abf43048647a8bdee02411a37"
+  version "1.3.0"
+  sha256 "1ddf9c08ffa9a94327589b869702d3d82c7fe2f221eb6c945bbd3c560354280d"
 
   url "https://github.com/garoknows/github-tracker/releases/download/v#{version}/Tracker-for-GitHub-#{version}.dmg"
   name "Tracker for GitHub"
